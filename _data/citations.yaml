@@ -155,6 +155,22 @@
   - gait
   plugin: sources.py
   file: sources.yaml
+- title: Estimating Fall Risk in Older Adults Using Postural Sway Parameters and Machine
+    Learning
+  authors:
+  - Haoxuan Zhang
+  - Ting Xiao
+  - Guna Sindhuja Siripurapu
+  - Shawn Kennedy
+  - Rita M. Patterson
+  - Mark V. Albert
+  publisher: "World Congress in Computer Science, Computer Engineering & Applied Computing\
+    \ (CSCE 2025), Springer, pp. 417\u2013428"
+  date: '2025-07-21'
+  tags:
+  - falls
+  plugin: sources.py
+  file: sources.yaml
 - title: Autoencoder-derived Single Summary Metric to Assess Gait Quality
   authors:
   - Thasina Tabashum
@@ -227,6 +243,19 @@
   publisher: arXiv
   date: '2024-01-01'
   link: https://doi.org/hcpkb8
+  tags:
+  - wearables
+  plugin: sources.py
+  file: sources.yaml
+- title: 'KARL: Knowledge-Attentive Representation Learning for Wearable Hand Gesture
+    Recognition in Motor-Impaired Individuals'
+  authors:
+  - Riyad Bin Rafiq
+  - Weishi Shi
+  - Mark V. Albert
+  publisher: "Joint European Conference on Machine Learning and Knowledge Discovery\
+    \ in Databases (ECML PKDD), Springer, pp. 530\u2013546"
+  date: '2026-09-07'
   tags:
   - wearables
   plugin: sources.py
@@ -898,6 +927,16 @@
   link: https://doi.org/hcppf4
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1007/978-3-030-84729-6_4
+  title: 'Transfer Learning: Leveraging Trained Models on Novel Tasks'
+  authors:
+  - Riyad Bin Rafiq
+  - Mark V. Albert
+  publisher: 'Educational Communications and Technology: Issues and Innovations'
+  date: '2022-01-01'
+  link: https://doi.org/hct7gk
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1145/3430665.3456364
   title: 'Design and Assessment of a Task-Driven Introductory Data Science Course
     Taught Concurrently in Multiple Languages: Python, R, and MATLAB'
@@ -970,6 +1009,20 @@
   publisher: Frontiers in Physiology
   date: '2021-10-27'
   link: https://doi.org/hcpkb5
+  tags:
+  - neuroscience
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/978-3-030-84729-6_12
+  title: 'Early Visual Processing: A Computational Approach to Understanding Primary
+    Visual Cortex'
+  authors:
+  - Ryan Moye
+  - Cindy Liang
+  - Mark V. Albert
+  publisher: 'Educational Communications and Technology: Issues and Innovations'
+  date: '2022-01-01'
+  link: https://doi.org/hct7gm
   tags:
   - neuroscience
   plugin: sources.py
