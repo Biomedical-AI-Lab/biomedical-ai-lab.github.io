@@ -21,6 +21,11 @@
   tags: [gait]
 - id: doi:10.52141/gcmas2022_13
   tags: [gait]
+- title: "Estimating Fall Risk in Older Adults Using Postural Sway Parameters and Machine Learning"
+  authors: ["Haoxuan Zhang", "Ting Xiao", "Guna Sindhuja Siripurapu", "Shawn Kennedy", "Rita M. Patterson", "Mark V. Albert"]
+  publisher: "World Congress in Computer Science, Computer Engineering & Applied Computing (CSCE 2025), Springer, pp. 417–428"
+  date: "2025-07-21"
+  tags: [falls]
 # No DOI: conference abstracts and papers, cited from their details
 - title: "Autoencoder-derived Single Summary Metric to Assess Gait Quality"
   authors: ["Thasina Tabashum", "Shou-Jen Wang", "K. Kruger", "J. Krzak", "Mark V. Albert"]
@@ -36,6 +41,11 @@
 - id: doi:10.3389/fneur.2012.00158
   tags: [wearables, parkinsons]
 - id: doi:10.48550/arXiv.2405.08969
+  tags: [wearables]
+- title: "KARL: Knowledge-Attentive Representation Learning for Wearable Hand Gesture Recognition in Motor-Impaired Individuals"
+  authors: ["Riyad Bin Rafiq", "Weishi Shi", "Mark V. Albert"]
+  publisher: "Joint European Conference on Machine Learning and Knowledge Discovery in Databases (ECML PKDD), Springer, pp. 530–546"
+  date: "2026-09-07"
   tags: [wearables]
 - id: doi:10.3390/s23042270
   tags: [wearables]
@@ -127,6 +137,7 @@
 - id: doi:10.1145/3441369.3441372
 - id: doi:10.1007/978-3-030-74188-4_2
 - id: doi:10.1007/978-3-030-84729-6
+- id: doi:10.1007/978-3-030-84729-6_4
 - id: doi:10.1145/3430665.3456364
 - title: "Play with trained hierarchical reinforcement learning agents in two common games: conference tutorial"
   authors: ["Chengping Yuan", "Mark V. Albert", "Daniel McGartland", "Jakob Smith", "A. Solorio"]
@@ -148,6 +159,8 @@
 - id: doi:10.1371/journal.pcbi.1000137
   tags: [neuroscience]
 - id: doi:10.3389/fphys.2021.695431
+  tags: [neuroscience]
+- id: doi:10.1007/978-3-030-84729-6_12
   tags: [neuroscience]
 - id: doi:10.3389/fncom.2016.00135
   tags: [neuroscience]
