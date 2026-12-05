@@ -184,6 +184,28 @@
   - gait
   plugin: sources.py
   file: sources.yaml
+- title: Predicting Surgery Likelihood and Surgical Outcomes for Children with Cerebral
+    Palsy Using Machine Learning
+  authors:
+  - Shou-Jen Wang
+  - Thasina Tabashum
+  - Joseph J. Krzak
+  - Karen M. Kruger
+  - Adam Graf
+  - Ross S. Chafetz
+  - Jon R. Davids
+  - Anita Bagley
+  - Susan E. Sienko
+  - Jeremy P. Bauer
+  - Fahmida Yasmin Rifat
+  - Mark V. Albert
+  publisher: IEEE International Conference on Bioinformatics and Biomedicine (BIBM
+    2026), Biomedical and Health Informatics (BHI) Workshop
+  date: '2026-12-02'
+  tags:
+  - gait
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1371/journal.pone.0036556
   title: Fall Classification by Machine Learning Using Mobile Phones
   authors:
@@ -656,6 +678,18 @@
   - language
   plugin: sources.py
   file: sources.yaml
+- title: Landmark-Based Exercise Assessment and Report Generation Using MediaPipe
+    and BioMistral
+  authors:
+  - Guna Sindhuja Siripurapu
+  - Mark V. Albert
+  publisher: IEEE International Conference on Bioinformatics and Biomedicine (BIBM
+    2026), 9th Workshop in AI Techniques for Biomedicine and Healthcare (AIBH)
+  date: '2026-12-03'
+  tags:
+  - language
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.3390/info16020136
   title: A Survey on Multimodal Large Language Models in Radiology for Report Generation
     and Visual Question Answering
@@ -744,6 +778,49 @@
   publisher: arXiv
   date: '2025-01-01'
   link: https://doi.org/hcppfx
+  tags:
+  - imaging
+  plugin: sources.py
+  file: sources.yaml
+- title: Autoregressive Echocardiography Reporting with Latent Resampling and Residual
+    Adaptation
+  authors:
+  - Himanshu Sharma
+  - Mark V. Albert
+  publisher: IEEE International Conference on Bioinformatics and Biomedicine (BIBM
+    2026), 4th International Workshop on Artificial Intelligence Based Multimodal
+    Medical Diagnosis (AIBMMD)
+  date: '2026-12-01'
+  tags:
+  - imaging
+  plugin: sources.py
+  file: sources.yaml
+- title: Self-Supervised Masked Autoencoder Pretraining for Cross-Speaker Vowel Classification
+    from Tongue Ultrasound Images
+  authors:
+  - Rohitha Aradhyula
+  - Ansh Kapadia
+  - Manasa Pochamaina
+  - Mark V. Albert
+  - Hedieh Hashemi
+  publisher: 'IEEE International Conference on Bioinformatics and Biomedicine (BIBM
+    2026), MI4BMI Workshop, Track C: Machine Learning for Biological and Medical Image
+    Big Data'
+  date: '2026-12-01'
+  tags:
+  - imaging
+  plugin: sources.py
+  file: sources.yaml
+- title: Vowel Classification of Ultrasound Tongue Images via Ultrasound Foundation
+    Model Adaptation
+  authors:
+  - Ansh Kapadia
+  - Rohitha Aradhyula
+  - Mark V. Albert
+  - Hedieh Hashemi
+  publisher: IEEE International Conference on Bioinformatics and Biomedicine (BIBM
+    2026), Undergraduate and High School Symposium (UGHS)
+  date: '2026-12-03'
   tags:
   - imaging
   plugin: sources.py
